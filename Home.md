@@ -7,7 +7,6 @@ Welcome to the wiki page of the open-sourced materials and process of HeRoSwarm 
 
 
 
-# Welcome to the HeRoSwarm Robot Assembly wiki!
 
 
 This page provides you instructions in assembling your robot for the HeRoSwarm.
