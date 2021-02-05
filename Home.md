@@ -1,3 +1,6 @@
+# Welcome to the HeRoSwarm Robot V1!
+
+
 Welcome to the wiki page of the open-sourced materials and process of HeRoSwarm V1 design and development.
 
 
@@ -37,6 +40,19 @@ Take a moment to identify the parts required for assembly (see figure 1)
 </p>
 
 
+## Contributors
+
+
+
+The content for this documentation was contributed by several students of the HeRoLab, including:
+
+Jacob Gil, Undergraduate Researcher at HeRoLab, University of Georgia
+
+Sanjay Sarma O V, Graduate Research Assistant at HeRoLab and DICE Lab, University of Georgia
+
+
+## Heterogeneous Robotics (HeRoLab)
+
 This project is a part of Swarms project at the Heterogeneous Robotics Research Lab (HeRoLab) of the University of Georgia.
 
 Please contact hero at uga . edu for any queries
@@ -44,8 +60,13 @@ Please contact hero at uga . edu for any queries
 http://hero.uga.edu/
 
 <p align="center">
-<img src="http://hero.uga.edu/wp-content/uploads/2019/04/HeRo-Logo-3.png" width="600">
+<img src="http://hero.uga.edu/wp-content/uploads/2019/04/HeRo-Logo-3.png" width="300">
 </p>
+
+
+
+
+
 
 
 
