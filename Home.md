@@ -48,11 +48,10 @@ The content for this documentation was contributed by several students of the He
 
 Sanjay Sarma O V, Graduate Research Assistant at HeRoLab and DICE Lab, University of Georgia
 
-Jacob Gil, Undergraduate student at HeRoLab
-
 Michael Starks, Undergraduate student at HeRoLab
 
-Aryan Gupta, high school student intern at HeRoLab
+Jacob Gil, Undergraduate student at HeRoLab
+
 
 ... and many of our lab members!
 
