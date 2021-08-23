@@ -47,9 +47,13 @@ Take a moment to identify the parts required for assembly (see figure 1)
 The content for this documentation was contributed by several students of the HeRoLab, including:
 
 Sanjay Sarma O V, Graduate Research Assistant at HeRoLab and DICE Lab, University of Georgia
+
 Jacob Gil, Undergraduate student at HeRoLab
+
 Michael Starks, Undergraduate student at HeRoLab
+
 Aryan Gupta, high school student intern at HeRoLab
+
 ... and many of our lab members!
 
 
